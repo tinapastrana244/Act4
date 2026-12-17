@@ -1,0 +1,5 @@
+Programación Orientada a Objetos 2026-2S
+Universidad Nacional de Colombia - Sede Medellín
+Actividad 4: Excepciones y lectura de archivos
+Ejercicio 6.8: el archivo se lee línea por línea con readline().
+Si el archivo no existe, se captura la excepción y se avisa al usuario.
